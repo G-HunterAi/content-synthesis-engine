@@ -1,0 +1,2 @@
+[console_scripts]
+synthesis = src.cli:cli

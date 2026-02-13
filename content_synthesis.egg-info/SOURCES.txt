@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+content_synthesis.egg-info/PKG-INFO
+content_synthesis.egg-info/SOURCES.txt
+content_synthesis.egg-info/dependency_links.txt
+content_synthesis.egg-info/entry_points.txt
+content_synthesis.egg-info/requires.txt
+content_synthesis.egg-info/top_level.txt
+src/__init__.py
+src/cli.py
+src/engine.py
